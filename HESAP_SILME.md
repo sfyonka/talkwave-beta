@@ -1,10 +1,10 @@
-# TalkWave – Hesap ve Veri Silme / Account & Data Deletion
+# Laflaş – Hesap ve Veri Silme / Account & Data Deletion
 
-**Uygulama:** TalkWave (Google Play) · **Geliştirici:** ESSYONK · **İletişim:** essyonk@gmail.com
+**Uygulama:** Laflaş (Google Play) · **Geliştirici:** ESSYONK · **İletişim:** essyonk@gmail.com
 
 ## Hesabınızı uygulama içinden silme (önerilen)
 
-1. TalkWave uygulamasını açın.
+1. Laflaş uygulamasını açın.
 2. Alt menüden **Profil** sekmesine gidin.
 3. **Hesabı Sil** butonuna dokunun ve onaylayın.
 
@@ -12,7 +12,7 @@ Hesap ve ilişkili veriler anında silinir.
 
 ## Uygulamaya erişemiyorsanız
 
-**essyonk@gmail.com** adresine "TalkWave hesap silme" konulu bir e-posta gönderin ve uygulamadaki kullanıcı adınızı yazın. Talebiniz en geç 30 gün içinde işleme alınır.
+**essyonk@gmail.com** adresine "Laflaş hesap silme" konulu bir e-posta gönderin ve uygulamadaki kullanıcı adınızı yazın. Talebiniz en geç 30 gün içinde işleme alınır.
 
 ## Silinen veriler
 
@@ -34,4 +34,4 @@ Hesap ve ilişkili veriler anında silinir.
 
 ---
 
-**English:** To delete your TalkWave account, open the app → **Profile** → **Delete Account**. If you cannot access the app, email **essyonk@gmail.com** with your username; requests are processed within 30 days. Profile, friends, chats, messages, photos/videos and Discover posts are deleted. Abuse reports are kept for up to 1 year; ban records of permanently banned accounts are retained to prevent ban evasion.
+**English:** To delete your Laflaş account, open the app → **Profile** → **Delete Account**. If you cannot access the app, email **essyonk@gmail.com** with your username; requests are processed within 30 days. Profile, friends, chats, messages, photos/videos and Discover posts are deleted. Abuse reports are kept for up to 1 year; ban records of permanently banned accounts are retained to prevent ban evasion.
